@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MahammadAshiq/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/MahammadAshiq/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MahammadAshiq/Leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/MahammadAshiq/Leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/MahammadAshiq/Leetcode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/MahammadAshiq/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/MahammadAshiq/Leetcode/tree/master/0189-rotate-array) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MahammadAshiq/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/MahammadAshiq/Leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/MahammadAshiq/Leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/MahammadAshiq/Leetcode/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MahammadAshiq/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/MahammadAshiq/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/MahammadAshiq/Leetcode/tree/master/0392-is-subsequence) |
@@ -367,4 +369,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/MahammadAshiq/Leetcode/tree/master/0073-set-matrix-zeroes) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/MahammadAshiq/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
